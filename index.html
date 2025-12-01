@@ -1,0 +1,81 @@
+r<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Event Registration Page</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="left-container">
+      <div class="img-container">
+        <img src="./Image/Event unboarding image.jpg" alt="unboarding image" />
+      </div>
+    </div>
+    <div class="right-container">
+      <div class="form-container">
+        <div class="title">
+          <h2>Event Registration Form</h2>
+          <p>Please fill in the details below to register for the event</p>
+        </div>
+        <form class="input-group-container">
+          <!-- Name Field -->
+          <div class="input-group">
+            <label for="name">Full Name</label>
+            <input
+              type="text"
+              id="name"
+              name="full-name"
+              placeholder="Adam mustapha"
+              required
+            />
+          </div>
+          <!-- Email Field -->
+          <div class="input-group">
+            <label for="email">Email Address</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="adam@gmail.com"
+              required
+            />
+          </div>
+
+          <div class="input-group">
+            <!-- Session Selection Field -->
+            <label for="session">Select Session:</label>
+            <select id="session" name="session" required>
+              <option value="book on monday">Book On Monday</option>
+              <option value="book on tuesday">Book On Tuesday</option>
+              <option value="book on wednesday">Book On Wednesday</option>
+              <option value="book on thursday">Book On Thursday</option>
+            </select>
+          </div>
+
+          <div class="input-group">
+            <!-- Date Selection Field -->
+            <label for="date">Preferred Date:</label>
+            <input type="date" id="date" name="preferred-date" required />
+          </div>
+
+          <div class="input-group">
+            <!-- Dietary Restrictions Field -->
+            <label for="dietary">Dietary Restrictions:</label>
+            <textarea
+              id="dietary"
+              name="dietary"
+              rows="4"
+              placeholder="Enter any dietary restrictions"
+            ></textarea>
+          </div>
+
+          <div class="button-container">
+            <!-- Submit Button -->
+            <button type="submit">Register</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
